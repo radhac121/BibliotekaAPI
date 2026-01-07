@@ -1,0 +1,228 @@
+{
+  "Version": 1,
+  "Hash": "XP2HepEjDs1i0umb78wDn4Vod6xDpTd3SpI7lDmvkw8=",
+  "Source": "LibraryAPI",
+  "BasePath": "_content/LibraryAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "LibraryAPI\\wwwroot",
+      "Source": "LibraryAPI",
+      "ContentRoot": "Z:\\Nowy folder (3)\\LibraryAPI\\wwwroot\\",
+      "BasePath": "_content/LibraryAPI",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "Z:\\Nowy folder (3)\\LibraryAPI\\wwwroot\\index.html",
+      "SourceId": "LibraryAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "Z:\\Nowy folder (3)\\LibraryAPI\\wwwroot\\",
+      "BasePath": "_content/LibraryAPI",
+      "RelativePath": "index#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "9e2iqgzv6c",
+      "Integrity": "oWaA80Ehuit6rPMNqYPAbD/vyfE8YFBK9Sxgji+EJhM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    },
+    {
+      "Identity": "Z:\\Nowy folder (3)\\LibraryAPI\\wwwroot\\main.js",
+      "SourceId": "LibraryAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "Z:\\Nowy folder (3)\\LibraryAPI\\wwwroot\\",
+      "BasePath": "_content/LibraryAPI",
+      "RelativePath": "main#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "z3cjib1s91",
+      "Integrity": "DzLbKRlaYAld4ZrTZwpXu+OzFWVfO5tufK1bQSr66Nk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\main.js"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "index.9e2iqgzv6c.html",
+      "AssetFile": "Z:\\Nowy folder (3)\\LibraryAPI\\wwwroot\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "226"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"oWaA80Ehuit6rPMNqYPAbD/vyfE8YFBK9Sxgji+EJhM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 06 Jan 2026 20:17:40 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "9e2iqgzv6c"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-oWaA80Ehuit6rPMNqYPAbD/vyfE8YFBK9Sxgji+EJhM="
+        }
+      ]
+    },
+    {
+      "Route": "index.html",
+      "AssetFile": "Z:\\Nowy folder (3)\\LibraryAPI\\wwwroot\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "226"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"oWaA80Ehuit6rPMNqYPAbD/vyfE8YFBK9Sxgji+EJhM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 06 Jan 2026 20:17:40 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-oWaA80Ehuit6rPMNqYPAbD/vyfE8YFBK9Sxgji+EJhM="
+        }
+      ]
+    },
+    {
+      "Route": "main.js",
+      "AssetFile": "Z:\\Nowy folder (3)\\LibraryAPI\\wwwroot\\main.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "200621"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DzLbKRlaYAld4ZrTZwpXu+OzFWVfO5tufK1bQSr66Nk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 06 Jan 2026 21:41:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-DzLbKRlaYAld4ZrTZwpXu+OzFWVfO5tufK1bQSr66Nk="
+        }
+      ]
+    },
+    {
+      "Route": "main.z3cjib1s91.js",
+      "AssetFile": "Z:\\Nowy folder (3)\\LibraryAPI\\wwwroot\\main.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "200621"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DzLbKRlaYAld4ZrTZwpXu+OzFWVfO5tufK1bQSr66Nk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 06 Jan 2026 21:41:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "z3cjib1s91"
+        },
+        {
+          "Name": "label",
+          "Value": "main.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-DzLbKRlaYAld4ZrTZwpXu+OzFWVfO5tufK1bQSr66Nk="
+        }
+      ]
+    }
+  ]
+}
